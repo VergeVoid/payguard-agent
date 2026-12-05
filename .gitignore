@@ -9,4 +9,5 @@ build/
 *.sqlite3
 .env
 .env.*
+!.env.example
 .DS_Store
